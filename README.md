@@ -341,24 +341,7 @@ The report includes:
 
 The dataset contains anonymised marketplace orders, order items, products, sellers, customers, payments, reviews, and geolocation data. Add the official dataset link here:
 
-`[Download the Olist dataset](ADD-DATASET-URL-HERE)`
-
----
-
-## Project Links
-
-- **LinkedIn carousel:** `ADD-LINKEDIN-POST-URL`
-- **Video walkthrough:** `ADD-VIDEO-URL`
-- **Portfolio page:** `ADD-PORTFOLIO-URL`
-- **LinkedIn:** `https://www.linkedin.com/in/kaung-si-thu01`
-
----
-
-## About Me
-
-I am building practical Business Intelligence and Data Analyst portfolio projects focused on turning operational data into clear, decision-ready reporting. I am currently exploring opportunities in Singapore involving Power BI, data modelling, dashboard development, operational analytics, and process improvement.
-
-If this project is relevant to your team, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/kaung-si-thu01).
+<a>https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce</a>
 
 ---
 
